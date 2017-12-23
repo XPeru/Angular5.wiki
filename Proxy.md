@@ -1,5 +1,5 @@
 Dada la estructura de Angular5, a pesar de en teoria centralizar todo en el servidor backend y agregar una linea como:
-`app.use(express.static(path.join(__dirname, '../Angular4/dist')));`
+```app.use(express.static(path.join(__dirname, '../Angular4/dist')));```
 
 en `server.js`, y de haber creado la version minified et uglified del codigo cliente, aparecen errores al momento de hacer un refresh en un navegador, da la impresion que se genera un conflicto entre el router de Angular5 y el router propio del servidor node.
 
@@ -11,4 +11,4 @@ La solucion es de agregar un pequeno proxy en el directorio root de Angular5 -> 
 
 Pero para que nuestro `ng serve` utilice este proxy, hay que agregarle:
 
-`ng serve --proxy-config proxy.config.json`
+```ng serve --proxy-config proxy.config.json```
